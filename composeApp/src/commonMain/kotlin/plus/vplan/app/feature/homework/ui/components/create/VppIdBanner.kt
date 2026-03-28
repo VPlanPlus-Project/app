@@ -11,7 +11,6 @@ import androidx.compose.ui.unit.dp
 import plus.vplan.app.core.ui.CoreUiRes
 import plus.vplan.app.core.ui.theme.ColorToken
 import plus.vplan.app.core.ui.theme.customColors
-import plus.vplan.app.feature.calendar.view.ui.components.InfoCard
 import plus.vplan.app.getVppIdAuthUrl
 import plus.vplan.app.core.ui.components.InfoCard
 import plus.vplan.app.utils.openUrl
