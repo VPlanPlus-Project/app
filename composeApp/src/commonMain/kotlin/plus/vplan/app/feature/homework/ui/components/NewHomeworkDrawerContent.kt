@@ -43,21 +43,21 @@ import io.github.vinceglb.filekit.dialogs.FileKitType
 import io.github.vinceglb.filekit.dialogs.compose.rememberFilePickerLauncher
 import io.github.vinceglb.filekit.path
 import org.jetbrains.compose.resources.painterResource
+import plus.vplan.app.core.common.ui.components.DateSelectConfiguration
+import plus.vplan.app.core.common.ui.components.DateSelectDrawer
 import plus.vplan.app.core.model.application.UnoptimisticTaskState
 import plus.vplan.app.core.ui.CoreUiRes
 import plus.vplan.app.core.ui.components.Button
 import plus.vplan.app.core.ui.components.ButtonSize
 import plus.vplan.app.core.ui.components.ButtonState
+import plus.vplan.app.feature.file.core.domain.model.AttachedFile
+import plus.vplan.app.feature.file.core.ui.RenameFileDialog
 import plus.vplan.app.feature.homework.ui.components.create.FileButtons
 import plus.vplan.app.feature.homework.ui.components.create.FileItem
 import plus.vplan.app.feature.homework.ui.components.create.LessonSelectDrawer
-import plus.vplan.app.feature.homework.ui.components.create.RenameFileDialog
 import plus.vplan.app.feature.homework.ui.components.create.SubjectAndDateTile
 import plus.vplan.app.feature.homework.ui.components.create.VisibilityTile
 import plus.vplan.app.feature.homework.ui.components.create.VppIdBanner
-import plus.vplan.app.ui.common.AttachedFile
-import plus.vplan.app.ui.components.DateSelectConfiguration
-import plus.vplan.app.ui.components.DateSelectDrawer
 import plus.vplan.app.ui.components.FullscreenDrawerContext
 import plus.vplan.app.core.ui.components.InfoCard
 
