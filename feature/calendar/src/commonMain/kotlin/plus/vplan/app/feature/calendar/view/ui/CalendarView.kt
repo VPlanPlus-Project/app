@@ -66,6 +66,7 @@ import plus.vplan.app.core.model.Homework
 import plus.vplan.app.core.model.Lesson
 import plus.vplan.app.core.model.Profile
 import plus.vplan.app.core.ui.CoreUiRes
+import plus.vplan.app.core.ui.components.InfoCard
 import plus.vplan.app.core.ui.components.SubjectIcon
 import plus.vplan.app.core.ui.util.textunit.toDp
 import plus.vplan.app.core.utils.date.inWholeMinutes
@@ -75,7 +76,6 @@ import plus.vplan.app.core.utils.date.plusWithCapAtMidnight
 import plus.vplan.app.core.utils.date.regularTimeFormat
 import plus.vplan.app.core.utils.date.until
 import plus.vplan.app.core.utils.string.DOT
-import plus.vplan.app.core.ui.components.InfoCard
 import plus.vplan.app.core.utils.ui.color.transparent
 import plus.vplan.app.feature.calendar.view.domain.model.LessonLayoutingInfo
 import plus.vplan.app.feature.calendar.view.domain.model.LessonRendering
