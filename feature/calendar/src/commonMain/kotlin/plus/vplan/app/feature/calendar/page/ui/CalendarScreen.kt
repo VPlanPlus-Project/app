@@ -97,6 +97,7 @@ import plus.vplan.app.core.model.Day
 import plus.vplan.app.core.model.Profile
 import plus.vplan.app.core.model.ProfileType
 import plus.vplan.app.core.model.application.AppPlatform
+import plus.vplan.app.core.ui.ConnectedPagerStates
 import plus.vplan.app.core.ui.CoreUiRes
 import plus.vplan.app.core.ui.components.MultiFab
 import plus.vplan.app.core.ui.components.MultiFabItem
@@ -172,7 +173,7 @@ private fun CalendarScreenContent(
     var isMultiFabExpanded by rememberSaveable { mutableStateOf(false) }
     var multiFabFabPosition by remember { mutableStateOf(Offset.Zero) }
 
-    var lastCalendarDateSwitchInteractionSource by remember { mutableStateOf<CalendarDateSwitchInteractionSource?>(null) }
+    val lastCalendarDateSwitchInteractionSource = remember { mutableStateOf<CalendarDateSwitchInteractionSource?>(null) }
 
     /**
      * The default height of the date selector bar
@@ -311,7 +312,7 @@ private fun CalendarScreenContent(
             verticalArrangement = Arrangement.Bottom,
         ) dateSelectorWrapper@{
             LaunchedEffect(weekPagerState.targetPage) {
-                if (lastCalendarDateSwitchInteractionSource != CalendarDateSwitchInteractionSource.WeekSelector) return@LaunchedEffect
+                if (lastCalendarDateSwitchInteractionSource.value != CalendarDateSwitchInteractionSource.WeekSelector) return@LaunchedEffect
                 localHapticFeedback.performHapticFeedback(HapticFeedbackType.GestureThresholdActivate)
                 val targetSelectedDate = LocalDate.now() + ((weekPagerState.targetPage - WEEK_PAGER_SIZE / 2).toLong() * 7).days
                 onEvent(CalendarEvent.SelectDate(targetSelectedDate))
@@ -325,7 +326,7 @@ private fun CalendarScreenContent(
 
             val isDraggingWeekPager by weekPagerState.interactionSource.collectIsDraggedAsState()
             LaunchedEffect(isDraggingWeekPager) {
-                if (isDraggingWeekPager) lastCalendarDateSwitchInteractionSource = CalendarDateSwitchInteractionSource.WeekSelector
+                if (isDraggingWeekPager) lastCalendarDateSwitchInteractionSource.value = CalendarDateSwitchInteractionSource.WeekSelector
             }
 
             val isMinimumReachedAnimatedSidePadding by animateFloatAsState(
@@ -389,7 +390,7 @@ private fun CalendarScreenContent(
         val calendarPagerState = rememberPagerState(CONTENT_PAGER_SIZE / 2) { CONTENT_PAGER_SIZE }
 
         LaunchedEffect(calendarPagerState.targetPage) {
-            if (lastCalendarDateSwitchInteractionSource != CalendarDateSwitchInteractionSource.CalendarPager) return@LaunchedEffect
+            if (lastCalendarDateSwitchInteractionSource.value != CalendarDateSwitchInteractionSource.CalendarPager) return@LaunchedEffect
             localHapticFeedback.performHapticFeedback(HapticFeedbackType.GestureThresholdActivate)
             val targetSelectedDate = LocalDate.now() + (calendarPagerState.targetPage - CONTENT_PAGER_SIZE / 2).toLong().days
             onEvent(CalendarEvent.SelectDate(targetSelectedDate))
@@ -399,15 +400,6 @@ private fun CalendarScreenContent(
             val targetPage = floor(state.selectedDate.toEpochDays() - LocalDate.now().toEpochDays() + CONTENT_PAGER_SIZE / 2f).toInt()
             if (targetPage == calendarPagerState.targetPage) return@LaunchedEffect
             calendarPagerState.animateScrollToPage(targetPage)
-        }
-
-        val isDraggingContentPager by calendarPagerState.interactionSource.collectIsDraggedAsState()
-        LaunchedEffect(isDraggingContentPager) {
-            if (isDraggingContentPager) lastCalendarDateSwitchInteractionSource = CalendarDateSwitchInteractionSource.CalendarPager
-        }
-
-        LaunchedEffect(calendarPagerState.currentPageOffsetFraction) {
-            if (!isDraggingContentPager) return@LaunchedEffect
         }
 
         val minute = 1.5.dp
@@ -560,7 +552,7 @@ private fun CalendarScreenContent(
                     .noRippleClickable { scope.launch { userDragDistance.animateTo(0f) } }
             ) {
                 LaunchedEffect(dayDetailPager.targetPage) {
-                    if (lastCalendarDateSwitchInteractionSource != CalendarDateSwitchInteractionSource.DayDetailPager) return@LaunchedEffect
+                    if (lastCalendarDateSwitchInteractionSource.value != CalendarDateSwitchInteractionSource.DayDetailPager) return@LaunchedEffect
                     localHapticFeedback.performHapticFeedback(HapticFeedbackType.GestureThresholdActivate)
                     val targetSelectedDate = LocalDate.now() + (dayDetailPager.targetPage - CONTENT_PAGER_SIZE / 2).toLong().days
                     onEvent(CalendarEvent.SelectDate(targetSelectedDate))
@@ -570,11 +562,6 @@ private fun CalendarScreenContent(
                     val targetPage = floor(state.selectedDate.toEpochDays() - LocalDate.now().toEpochDays() + CONTENT_PAGER_SIZE / 2f).toInt()
                     if (targetPage == dayDetailPager.targetPage) return@LaunchedEffect
                     dayDetailPager.animateScrollToPage(targetPage)
-                }
-
-                val isDraggingDayDetailPager by dayDetailPager.interactionSource.collectIsDraggedAsState()
-                LaunchedEffect(isDraggingDayDetailPager) {
-                    if (isDraggingDayDetailPager) lastCalendarDateSwitchInteractionSource = CalendarDateSwitchInteractionSource.DayDetailPager
                 }
 
                 Column(Modifier.fillMaxSize()) {
@@ -733,10 +720,11 @@ private fun CalendarScreenContent(
             }
         }
 
-        LaunchedEffect(dayDetailPager.currentPageOffsetFraction) {
-            if (lastCalendarDateSwitchInteractionSource != CalendarDateSwitchInteractionSource.DayDetailPager) return@LaunchedEffect
-            calendarPagerState.scrollToPage(dayDetailPager.currentPage, dayDetailPager.currentPageOffsetFraction)
-        }
+        ConnectedPagerStates(
+            dayDetailPager to CalendarDateSwitchInteractionSource.DayDetailPager,
+            calendarPagerState to CalendarDateSwitchInteractionSource.CalendarPager,
+            lastPagerInteractionKey = lastCalendarDateSwitchInteractionSource
+        )
 
         if (state.platform != AppPlatform.iOS) FloatingActionButton(
             onClick = { isMultiFabExpanded = !isMultiFabExpanded },
