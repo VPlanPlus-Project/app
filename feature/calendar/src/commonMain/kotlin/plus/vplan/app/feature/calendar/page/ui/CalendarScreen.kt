@@ -110,6 +110,7 @@ import plus.vplan.app.core.utils.date.atStartOfWeek
 import plus.vplan.app.core.utils.date.inWholeMinutes
 import plus.vplan.app.core.utils.date.isoWeekNumber
 import plus.vplan.app.core.utils.date.longMonthNames
+import plus.vplan.app.core.utils.date.minus
 import plus.vplan.app.core.utils.date.now
 import plus.vplan.app.core.utils.date.plus
 import plus.vplan.app.core.utils.date.shortDayOfWeekNames
@@ -131,6 +132,7 @@ import plus.vplan.app.feature.homework.detail.ui.HomeworkDetailDrawer
 import kotlin.math.absoluteValue
 import kotlin.math.floor
 import kotlin.time.Duration.Companion.days
+import kotlin.time.Duration.Companion.milliseconds
 
 private const val WEEK_PAGER_SIZE = 100
 private const val CONTENT_PAGER_SIZE = 800
@@ -583,6 +585,14 @@ private fun CalendarScreenContent(
                             stiffness = 270f
                         ),
                     )
+
+                    val targetDate = run {
+                        val currentPagerDate = LocalDate.now().plus((dayDetailPager.currentPage - CONTENT_PAGER_SIZE / 2), DateTimeUnit.DAY)
+                        if (dayDetailPager.currentPageOffsetFraction > 0.5f) return@run currentPagerDate + 1.days
+                        if (dayDetailPager.currentPageOffsetFraction < -0.5f) return@run currentPagerDate - 1.days
+                        return@run currentPagerDate
+                    }
+
                     AnimatedVisibility(
                         visible = userDragDistance.targetValue.toDp() >= dragToShowDayDetailsMinimumThreshold,
                         enter = fadeIn(),
@@ -598,10 +608,10 @@ private fun CalendarScreenContent(
                         ) {
                             Title(
                                 icon = null,
-                                title = LocalDate.now() untilText state.selectedDate,
+                                title = LocalDate.now() untilText targetDate,
                             )
                             Text(
-                                text = state.selectedDate.format(LocalDate.Format {
+                                text = targetDate.format(LocalDate.Format {
                                     dayOfWeek(shortDayOfWeekNames)
                                     chars(", ")
                                     day(Padding.NONE)
@@ -712,7 +722,7 @@ private fun CalendarScreenContent(
                                 scope.launch {
                                     repeat(index + 1) {
                                         visibleIndex++
-                                        delay(50)
+                                        delay(50.milliseconds)
                                     }
                                 }
                             }
