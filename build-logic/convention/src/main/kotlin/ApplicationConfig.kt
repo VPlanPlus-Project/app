@@ -5,11 +5,11 @@ val applicationConfig = ApplicationConfig(
     versionMajor = 0,
     versionMinor = 4,
     versionPatch = 19,
-    build = 1,
+    build = 2,
     channel = ApplicationConfig.Channel.Production,
     android = ApplicationConfig.Android(
         minSdk = 24,
-        targetSdk = 36
+        targetSdk = 37
     )
 )
 
