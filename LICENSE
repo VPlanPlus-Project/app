@@ -1,0 +1,314 @@
+# VPlanPlus Non-Commercial Source-Available License
+
+**Version 1.0 — 26 July 2026**
+
+Copyright © 2026 Julius Babies and contributors.
+
+This license applies to the source code of the VPlanPlus application, including its associated source code, configuration, build files, and other materials explicitly marked as being covered by this license (collectively, the **"Software"**).
+
+The vpp.ID backend system, its source code, infrastructure, services, and any other components not explicitly covered by this license are **not** licensed under this license.
+
+By using, modifying, or distributing the Software, you agree to the terms of this license.
+
+---
+
+## 1. Definitions
+
+### 1.1 "You"
+
+**"You"** means any individual or legal entity exercising rights under this license.
+
+### 1.2 "Software"
+
+**"Software"** means the VPlanPlus application source code and any other files explicitly identified as being licensed under this license.
+
+### 1.3 "Modified Software"
+
+**"Modified Software"** means the Software or any derivative work based on the Software that contains modifications, additions, or other changes to the Software.
+
+### 1.4 "Distribute"
+
+**"Distribute"** means to make the Software or Modified Software available to another person or entity, including by publishing, sharing, providing, hosting, or otherwise making it available for download or installation.
+
+### 1.5 "Commercial Use"
+
+**"Commercial Use"** means any use primarily intended for or directed toward commercial advantage, monetary compensation, or financial gain.
+
+Commercial Use includes, but is not limited to:
+
+* selling the Software or Modified Software;
+* offering the Software or Modified Software as a paid product or service;
+* using the Software or Modified Software as part of a commercial product or service;
+* distributing the Software or Modified Software in connection with advertising or monetization;
+* using the Software or Modified Software to generate revenue for a business or organization; or
+* using the Software or Modified Software in a manner primarily intended to provide commercial advantage or monetary compensation.
+
+Use by a school, educational institution, non-profit organization, or individual is not Commercial Use solely because the organization or individual exists or operates in an institutional context.
+
+The mere existence of donations, grants, sponsorships, or other funding does not by itself constitute Commercial Use, provided that the Software is not offered as a paid product or service and is not primarily used to generate commercial revenue.
+
+---
+
+## 2. Copyright License
+
+Subject to the terms and conditions of this license, the copyright holders grant You a worldwide, royalty-free, non-exclusive, non-transferable license to:
+
+* use the Software;
+* study the Software;
+* modify the Software;
+* create Modified Software;
+* reproduce the Software; and
+* Distribute the Software and Modified Software,
+
+provided that such activities comply with this license.
+
+This license does not grant any rights beyond those expressly stated in this license.
+
+---
+
+## 3. Non-Commercial Use Only
+
+You may use, modify, reproduce, and Distribute the Software only for non-commercial purposes.
+
+You may not engage in Commercial Use of the Software or Modified Software without prior written permission from the copyright holder.
+
+The copyright holder may grant separate permissions or commercial licenses to specific individuals or organizations. Such permissions may contain additional terms and may be granted on an individual basis.
+
+A separate commercial permission granted to one person or organization does not automatically grant any rights to any other person or organization.
+
+---
+
+## 4. Modification and Derivative Works
+
+You are permitted to modify the Software and create Modified Software.
+
+Modified Software may be created for private or internal use without the obligation to publish the modifications.
+
+However, if You Distribute Modified Software, the conditions of Section 5 apply.
+
+---
+
+## 5. Source Code Availability Upon Distribution
+
+If You Distribute Modified Software, You must make the complete corresponding source code of the Modified Software available to the recipients of that Modified Software.
+
+The source code must:
+
+* include all modifications made to the Software;
+* include the source code necessary to build the distributed version;
+* include relevant build configuration and dependency configuration required to reproduce the distributed version, where applicable; and
+* be provided under terms that allow the recipients to use, study, modify, and Distribute the source code in accordance with this license.
+
+The source code may be made available by:
+
+* including it with the Modified Software;
+* providing a durable and publicly accessible download location; or
+* providing another reasonable method that allows recipients to obtain the complete corresponding source code.
+
+The source code must remain available for at least as long as the corresponding Modified Software is being Distributed by You.
+
+---
+
+## 6. Distribution Conditions
+
+When You Distribute the Software or Modified Software, You must:
+
+1. include a copy of this license or a clear reference to it;
+2. retain all existing copyright notices;
+3. retain notices identifying the original authors and copyright holders;
+4. clearly identify any significant modifications made to the Software; and
+5. comply with the requirements of Section 5 if the distributed work is Modified Software.
+
+You may not impose additional restrictions that prevent the recipients from exercising the rights granted by this license.
+
+---
+
+## 7. Name, Branding, and Forks
+
+This license does not grant any right to use the name **"VPlanPlus"**, the VPlanPlus logo, associated branding, or any other trademarks or distinctive identifiers of VPlanPlus or its contributors.
+
+You may create and Distribute a fork or Modified Software.
+
+However, a fork or Modified Software must be clearly distinguishable from the original VPlanPlus application.
+
+You may not:
+
+* present a Modified Software as the official VPlanPlus application;
+* imply that the copyright holder or the official VPlanPlus project endorses, supports, or maintains the Modified Software without explicit permission;
+* use the name **"VPlanPlus"** as the sole or primary name of a Modified Software; or
+* otherwise create a misleading impression that the Modified Software is the official version of VPlanPlus.
+
+A name such as the following may be used, provided that it does not otherwise create confusion:
+
+* `VPlanPlus Community Fork`
+* `VPlanPlus Enhanced`
+* `VPlanPlus [Name] Fork`
+
+The copyright holder may provide additional written permission regarding the use of the VPlanPlus name or branding.
+
+---
+
+## 8. Contributions
+
+Unless otherwise agreed in writing, any contribution intentionally submitted for inclusion in the Software is provided under the same license as the part of the Software to which the contribution relates.
+
+By submitting a contribution to the official VPlanPlus project, You represent that:
+
+1. You have the legal right to submit the contribution;
+2. the contribution does not knowingly violate the rights of any third party; and
+3. You grant the copyright holder and the VPlanPlus project the rights necessary to use, modify, reproduce, Distribute, and license the contribution as part of the Software.
+
+The copyright holder may choose to distribute the Software under this license or under another license in the future.
+
+Contributors retain copyright in their original contributions unless they explicitly transfer that copyright.
+
+---
+
+## 9. Third-Party Components
+
+The Software may contain or depend on third-party software.
+
+Third-party software is not necessarily licensed under this license.
+
+The applicable license terms for third-party components remain in effect and may grant rights or impose obligations that are separate from this license.
+
+You are responsible for complying with the licenses applicable to third-party components that You use, modify, or Distribute.
+
+Nothing in this license is intended to restrict rights that You receive directly from a third-party license and that cannot legally be restricted by this license.
+
+---
+
+## 10. VPlanPlus Services and APIs
+
+This license applies only to the Software covered by Section 1.
+
+It does not grant any license to:
+
+* the vpp.ID backend system;
+* the source code of the vpp.ID backend system;
+* private infrastructure;
+* databases;
+* credentials;
+* internal services;
+* proprietary server-side implementations; or
+* any other component not explicitly covered by this license.
+
+Use of publicly available VPlanPlus or vpp.ID APIs is governed by the terms applicable to those APIs.
+
+This license does not grant You any right to access, copy, modify, host, reverse engineer, or reproduce the implementation of the vpp.ID backend system.
+
+The availability of an API does not imply that the implementation behind that API is licensed under this license.
+
+---
+
+## 11. No Trademark License
+
+Nothing in this license grants You any trademark rights.
+
+The names **"VPlanPlus"**, **"vpp.ID"**, associated logos, and other project-specific branding may be protected independently of the copyright in the Software.
+
+Any use of such names or branding must comply with applicable trademark law and the requirements of Section 7.
+
+---
+
+## 12. No Warranty
+
+THE SOFTWARE IS PROVIDED **"AS IS"**, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDERS, AUTHORS, CONTRIBUTORS, AND DISTRIBUTORS DISCLAIM ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO:
+
+* WARRANTIES OF MERCHANTABILITY;
+* FITNESS FOR A PARTICULAR PURPOSE;
+* TITLE;
+* NON-INFRINGEMENT;
+* ACCURACY;
+* AVAILABILITY;
+* SECURITY; AND
+* CORRECTNESS.
+
+The Software may contain errors, bugs, security vulnerabilities, or other defects.
+
+You are solely responsible for determining whether the Software is suitable for Your intended use.
+
+---
+
+## 13. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, NO COPYRIGHT HOLDER, AUTHOR, CONTRIBUTOR, OR DISTRIBUTOR OF THE SOFTWARE SHALL BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR OTHER DAMAGES ARISING OUT OF OR RELATED TO:
+
+* the use or inability to use the Software;
+* the use or inability to use Modified Software;
+* errors or defects in the Software;
+* loss of data;
+* loss of profits;
+* loss of business opportunities;
+* service interruptions; or
+* any other use of the Software.
+
+This limitation applies regardless of the legal theory of liability, including contract, tort, negligence, strict liability, or otherwise.
+
+Nothing in this license excludes or limits liability to the extent that such exclusion or limitation is prohibited by applicable law.
+
+---
+
+## 14. Termination
+
+Your rights under this license terminate automatically if You fail to comply with its terms.
+
+Upon termination, You must cease exercising the rights granted by this license.
+
+Termination does not terminate the rights of recipients who have received the Software from You in compliance with this license, provided that those recipients continue to comply with the terms of this license.
+
+Sections that by their nature should survive termination shall survive termination, including the provisions concerning copyright, trademarks, warranty disclaimers, and limitation of liability.
+
+---
+
+## 15. No Additional Restrictions
+
+You may not impose additional legal or technical restrictions on the rights granted by this license.
+
+In particular, You may not distribute the Software in a way that prevents recipients from exercising the rights expressly granted by this license.
+
+This section does not prevent You from applying reasonable terms to services or infrastructure that are separate from the Software itself.
+
+---
+
+## 16. Severability
+
+If any provision of this license is held to be invalid or unenforceable, that provision shall be modified to the minimum extent necessary to make it valid and enforceable.
+
+The remaining provisions shall remain in full force and effect.
+
+---
+
+## 17. No Waiver
+
+The failure of a copyright holder to enforce any provision of this license shall not constitute a waiver of that provision or of the right to enforce it in the future.
+
+A waiver must be explicit and in writing.
+
+---
+
+## 18. Entire Agreement
+
+This license constitutes the entire agreement concerning the rights granted to You with respect to the Software, unless a separate written agreement applies.
+
+Any separate written permission or commercial license granted by a copyright holder may modify or supplement the rights granted by this license for the specific recipient of that permission.
+
+---
+
+## 19. Governing Law
+
+This license shall be governed by the laws applicable at the principal residence of the copyright holder, unless mandatory applicable law provides otherwise.
+
+The mandatory legal rights of consumers and other protected parties remain unaffected.
+
+---
+
+## 20. Copyright
+
+Copyright © 2026 Julius Babies and contributors.
+
+The copyright holder may be contacted through the official VPlanPlus project repository or through the contact information published by the copyright holder.
+
+VPlanPlus is a project by Julius Babies.
