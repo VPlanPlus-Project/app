@@ -2,7 +2,7 @@
 
 [<img src="https://raw.githubusercontent.com/Julius-Babies/Julius-Babies/main/static/googleplay.png" alt="Get it on Google Play" height="50px">](https://play.google.com/store/apps/details?id=plus.vplan.app)
 [<img src="https://raw.githubusercontent.com/Julius-Babies/Julius-Babies/main/static/ghreleases.png" alt="Get it on GitHub Releases" height="50px">](https://github.com/VPlanPlus-Project/app/releases/latest)
-[<img src="https://raw.githubusercontent.com/VPlanPlus-Project/app/main/.github/assets/testflight.png" alt="Get it on TestFlight" height="50px">](https://testflight.apple.com/join/VYZ67Kp6)<br />
+[<img src="https://raw.githubusercontent.com/VPlanPlus-Project/app/refs/heads/main/.github/assets/testflight.png" alt="Get it on TestFlight" height="50px">](https://testflight.apple.com/join/VYZ67Kp6)<br />
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
