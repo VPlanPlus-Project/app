@@ -7,9 +7,6 @@ plugins {
 }
 
 kotlin {
-    compilerOptions {
-        freeCompilerArgs.add("-Xexplicit-backing-fields")
-    }
     android {
         namespace = "plus.vplan.app.feature.grades"
         compileSdk = applicationConfig.android.targetSdk

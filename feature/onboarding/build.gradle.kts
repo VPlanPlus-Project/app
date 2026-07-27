@@ -6,9 +6,6 @@ plugins {
 }
 
 kotlin {
-    compilerOptions {
-        freeCompilerArgs.add("-Xexplicit-backing-fields")
-    }
     android {
         namespace = "plus.vplan.app.feature.onboarding"
         compileSdk = applicationConfig.android.targetSdk
