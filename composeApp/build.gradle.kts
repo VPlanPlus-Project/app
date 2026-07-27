@@ -32,7 +32,6 @@ kotlin {
 
     compilerOptions {
         optIn.add("kotlin.uuid.ExperimentalUuidApi")
-        freeCompilerArgs.add("-Xcontext-parameters")
         freeCompilerArgs.add("-opt-in=kotlin.contracts.ExperimentalContracts")
         optIn.add("kotlin.time.ExperimentalTime")
     }
