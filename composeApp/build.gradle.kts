@@ -59,6 +59,14 @@ kotlin {
 //            export(project(":core:common"))
 
 
+            export(project(":feature:assessment:detail"))
+            export(project(":feature:assessment:create"))
+            export(project(":feature:assessment:core"))
+            export(project(":feature:homework:detail"))
+            export(project(":feature:homework:create"))
+            export(project(":feature:homework:core"))
+            export(project(":feature:file:core"))
+            export(project(":feature:calendar"))
             export(project(":feature:onboarding"))
             export(project(":feature:grades"))
 
@@ -74,8 +82,6 @@ kotlin {
             // AndroidX
             implementation(libs.androidx.activity.compose)
             implementation(libs.androidx.biometric)
-            implementation(libs.androidx.browser)
-            implementation(libs.androidx.icons.extended)
             implementation(libs.androidx.sqlite.framework)
             implementation(libs.androidx.work.runtime.ktx)
 
@@ -117,6 +123,14 @@ kotlin {
             implementation(project(":core:common"))
 
 
+            implementation(project(":feature:assessment:detail"))
+            implementation(project(":feature:assessment:create"))
+            implementation(project(":feature:assessment:core"))
+            implementation(project(":feature:homework:detail"))
+            implementation(project(":feature:homework:create"))
+            implementation(project(":feature:homework:core"))
+            implementation(project(":feature:file:core"))
+            implementation(project(":feature:calendar"))
             implementation(project(":feature:onboarding"))
             implementation(project(":feature:grades"))
 
@@ -124,7 +138,6 @@ kotlin {
             implementation(libs.compose.components.resources)
             implementation(libs.compose.foundation)
             implementation(libs.compose.material3)
-            implementation(compose.materialIconsExtended)
             implementation(libs.compose.runtime)
             implementation(libs.compose.ui)
             implementation(libs.compose.ui.tooling.preview)
@@ -173,6 +186,14 @@ kotlin {
             api(project(":core:ui"))
             api(project(":core:utils"))
 
+            api(project(":feature:assessment:detail"))
+            api(project(":feature:assessment:create"))
+            api(project(":feature:assessment:core"))
+            api(project(":feature:homework:detail"))
+            api(project(":feature:homework:create"))
+            api(project(":feature:homework:core"))
+            api(project(":feature:file:core"))
+            api(project(":feature:calendar"))
             api(project(":feature:onboarding"))
             api(project(":feature:grades"))
         }

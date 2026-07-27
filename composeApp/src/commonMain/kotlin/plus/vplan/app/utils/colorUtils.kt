@@ -2,8 +2,6 @@ package plus.vplan.app.utils
 
 import androidx.compose.ui.graphics.Color
 
-fun Color.transparent(alpha: Float = 0f) = this.copy(alpha = alpha)
-
 fun String.generateColor(): Color {
     var hash = 0
     for (char in this) {
