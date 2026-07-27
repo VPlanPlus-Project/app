@@ -187,7 +187,7 @@ jobs:
                 run: mv VPlanPlus.ipa ${{ env.TAG_NAME }}.ipa
 
             -   name: Create release
-                uses: softprops/action-gh-release@v2
+                uses: softprops/action-gh-release@v3
                 with:
                     files: |
                         ${{ env.TAG_NAME }}.apk
@@ -214,7 +214,7 @@ jobs:
                     serviceAccountJsonPlainText: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
                     packageName: plus.vplan.app
                     releaseFiles: ${{ env.TAG_NAME }}.aab
-                    track: ${{ endsWith(env.TAG_NAME, '-internal') && 'internal' || endsWith(env.TAG_NAME, '-closed') && 'alpha' || endsWith(env.TAG_NAME, '-open') && 'beta' || 'production' }}
+                    tracks: ${{ endsWith(env.TAG_NAME, '-internal') && 'internal' || endsWith(env.TAG_NAME, '-closed') && 'alpha' || endsWith(env.TAG_NAME, '-open') && 'beta' || 'production' }}
                     releaseName: ${{ env.TAG_NAME }}
 
     deploy-ios:
