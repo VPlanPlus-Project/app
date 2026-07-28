@@ -8,6 +8,12 @@ import co.touchlab.kermit.Logger
 import org.koin.core.KoinApplication
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
+import org.koin.core.context.loadKoinModules
+import org.koin.dsl.module
+import platform.UIKit.UIBarMetricsDefault
+import platform.UIKit.UIImage
+import platform.UIKit.UINavigationController
+import platform.UIKit.UIRectEdgeAll
 import platform.UIKit.UIViewController
 import plus.vplan.app.core.data.file.OpenQuicklook
 import plus.vplan.app.feature.onboarding.IosDevInfoSheetHandler
@@ -42,9 +48,28 @@ fun mainViewController(
     updateTaskFromUrl(url)
     updateTaskFromNotification(notificationTask)
 
-    mainViewController = ComposeUIViewController { App(task = task) }
+    val composeVC = ComposeUIViewController { App(task = task) }
+    mainViewController = composeVC
 
-    return mainViewController
+    val navController = UINavigationController(rootViewController = composeVC).apply {
+        navigationBar.setBackgroundImage(
+            UIImage(),
+            forBarMetrics = UIBarMetricsDefault
+        )
+        navigationBar.hidden = true
+        navigationBar.shadowImage = UIImage()
+        navigationBar.translucent = true
+
+        composeVC.edgesForExtendedLayout = UIRectEdgeAll
+        composeVC.extendedLayoutIncludesOpaqueBars = true
+    }
+
+    loadKoinModules(module {
+        single<UIViewController> { composeVC }
+    })
+
+    return navController
+
 }
 
 @Suppress("unused") // Is called in SwiftUI

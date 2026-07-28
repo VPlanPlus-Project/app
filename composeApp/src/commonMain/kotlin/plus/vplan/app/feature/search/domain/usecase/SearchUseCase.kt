@@ -15,7 +15,7 @@ import kotlinx.coroutines.launch
 import kotlinx.datetime.LocalDate
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
-import plus.vplan.app.core.common.usecase.GetCurrentProfileUseCase
+import plus.vplan.app.core.common.domain.usecase.GetCurrentProfileUseCase
 import plus.vplan.app.core.data.assessment.AssessmentRepository
 import plus.vplan.app.core.data.besteschule.GradesRepository
 import plus.vplan.app.core.data.group.GroupRepository
@@ -25,7 +25,7 @@ import plus.vplan.app.core.data.substitution_plan.SubstitutionPlanRepository
 import plus.vplan.app.core.data.teacher.TeacherRepository
 import plus.vplan.app.core.model.Assessment
 import plus.vplan.app.core.utils.date.now
-import plus.vplan.app.feature.calendar.ui.calculateLayouting
+import plus.vplan.app.feature.calendar.page.ui.calculateLayouting
 import plus.vplan.app.feature.search.domain.model.SearchResult
 
 class SearchUseCase(
